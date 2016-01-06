@@ -1,3 +1,5 @@
+**2.0.0**:
+
 **1.1.0**:
 - Based on pac4j v1.7
 - OpenID Connect and Strava support
