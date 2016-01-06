@@ -1,1 +1,1 @@
-Welcome to the vertx-pac4j wiki!
+* [Release notes](https://github.com/pac4j/vertx-pac4j/wiki/Release-notes)
