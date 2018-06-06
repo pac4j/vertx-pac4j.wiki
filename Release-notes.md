@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**4.0.0**
+- Upgrade to Vert.x 3.5.2
+
 **3.1.0**
 - The `renewSession` capability is enabled
 
