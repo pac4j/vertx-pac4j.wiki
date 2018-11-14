@@ -1,0 +1,7 @@
+### -> 4.x
+
+Version 3.x of pac4j is now required.
+
+### Supported versions
+
+vertx-pac4j 3.0.1 has been tested with vert.x 3.4.1 and 3.4.2, and pac4j 2.0.0 and 2.1.0. We would expect subsequent pac4j 2.x and vert.x 3.3.x and 3.4.x releases to be essentially drop-in replacements.
