@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**4.1.0**
+- Upgrade to Vert.x v3.6.2
+- Update to pac4j v3.4.0
+
 **4.0.0**
 - Upgrade to Vert.x v3.5.3
 - Update to pac4j v3.2
