@@ -1,6 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**5.0.0**
+**5.0.1**
+- Fix pac4j profiles saved in certain type of clustered sessions
+
 **5.0.0**
 - Upgrade to pac4j v4
 - Upgrade to Vert.x v3.9
