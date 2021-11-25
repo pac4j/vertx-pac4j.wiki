@@ -4,6 +4,6 @@ You need to define a logout endpoint using the `LogoutHandler` to handle logout.
 
 **Example:**
 
-```
+```java
 return new LogoutHandler(vertx, sessionStore, new LogoutHandlerOptions(), config);
 ```
