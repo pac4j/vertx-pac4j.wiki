@@ -4,7 +4,7 @@ You need to define a callback endpoint using the `CallbackFilter` only for web a
 
 **Example:**
 
-```
+```java
 final CallbackHandlerOptions callbackHandlerOptions = new CallbackHandlerOptions().setDefaultUrl("/").setMultiProfile(true);
 final CallbackHandler callbackHandler = new CallbackHandler(vertx, sessionStore, config, callbackHandlerOptions);
 router.get("/callback").handler(callbackHandler);
