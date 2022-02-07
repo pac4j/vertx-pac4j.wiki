@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 6.0.1:**
+- Update to pac4j v5.3.1 because of pac4j v5.1 "none" token algorithm https://nvd.nist.gov/vuln/detail/CVE-2021-44878
+- Fix Netty HTTP request smuggling https://nvd.nist.gov/vuln/detail/CVE-2021-43797
+
 **Version 6.0.0:**
 - Update to pac4j v5
 - Upgrade to Vert.x v4.2
