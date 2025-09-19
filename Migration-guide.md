@@ -1,3 +1,7 @@
+### -> 7.x
+
+Version 6.x of pac4j is now required. JDK 17 is required too.
+
 ### -> 6.x
 
 Version 5.x of pac4j is now required. JDK 11 is required too.
