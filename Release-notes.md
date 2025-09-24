@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 7.0.1:**
+- Bugfixes
+
 **Version 7.0.0:**
 - Updated to Vert.x 5 and pac4j v6
 
