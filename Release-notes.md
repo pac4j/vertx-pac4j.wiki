@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 7.0.3:**
+- Fix: `Pac4jUser` must be `ClusterSerializable` to be use on a redis session store
+
 **Version 7.0.2:**
 - Fix: correctly set user in RoutingContext by casting userContext to UserContextInternal
 
