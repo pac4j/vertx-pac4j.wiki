@@ -5,6 +5,7 @@
 * [Security configuration](https://github.com/pac4j/vertx-pac4j/wiki/Security-configuration)
 * [Callback configuration](https://github.com/pac4j/vertx-pac4j/wiki/Callback-configuration)
 * [Logout configuration](https://github.com/pac4j/vertx-pac4j/wiki/Logout-configuration)
+* [Session stores and clustering](https://github.com/pac4j/vertx-pac4j/wiki/Session-stores-and-clustering)
 
 ---
 
