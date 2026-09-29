@@ -89,11 +89,13 @@ config.setSessionLogoutHandler(logout);
 
 This `destroySession` setting controls SSO session logout. `LogoutHandlerOptions.destroySession` is a separate option for the application's logout endpoint.
 
-### Known back-channel persistence issue
+### Back-channel persistence
 
-The restored integration test confirms a persistence issue in the current implementation, before its correction: with a shared store returning a detached session object, back-channel logout removes the SSO mappings but fails to persist profile removal or delete the stored session. The browser can remain authenticated. Configuring `VertxClusteredMapStore` does not resolve this second step.
+The restored integration test confirmed a persistence issue in the implementation preceding the 7.1 correction: with a shared store returning a detached session object, back-channel logout removed the SSO mappings but failed to persist profile removal or delete the stored session. The browser could remain authenticated. Configuring `VertxClusteredMapStore` alone does not resolve this second step.
 
-The test verifies the session in the backing store and makes another browser request on the original node, rather than treating a successful callback response as proof of logout. The correction must make these assertions pass for both values of `destroySession`.
+The correction prepared for `7.1.0-SNAPSHOT` explicitly saves changes to tracked sessions with the underlying session store's `put` method and removes destroyed sessions with `delete`. It waits for completion and propagates storage failures. Sessions attached to the current HTTP request continue to be persisted by Vert.x `SessionHandler`.
+
+The test verifies the session in the backing store and makes another browser request on the original node, rather than treating a successful callback response as proof of logout. All five integration scenarios now pass locally, including both values of `destroySession`. This documents the development correction; it does not indicate that a fixed version has been released.
 
 ## Integration test
 
@@ -113,4 +115,4 @@ To run it alone:
 mvn -Dtest=CasLogoutIntegrationTest test
 ```
 
-It covers shared session/profile data, both directions of SSO mappings, and front-channel and back-channel logout with and without destroying the session. Before the persistence correction, the two back-channel cases fail; the recording and front-channel cases pass. No profile, skip annotation, or expected-failure assertion hides these failures.
+It covers shared session/profile data, both directions of SSO mappings, and front-channel and back-channel logout with and without destroying the session. The two back-channel cases reproduced the defect before the correction and pass with it. No profile, skip annotation, or expected-failure assertion hides these checks.
